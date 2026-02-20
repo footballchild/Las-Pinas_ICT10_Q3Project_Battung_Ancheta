@@ -42,23 +42,49 @@
             border-radius: 10px;
         }
 
-        input, button {
-            width: 90%;
-            padding: 8px;
-            margin: 5px 0;
-            border-radius: 5px;
-        }
-
         button {
-            background-color: #775065;
-            color: white;
-            border: none;
-            cursor: pointer;
-        }
+  width: 90%;
+  padding: 12px;
+  margin-top: 10px;
 
-        button:hover {
-            opacity: 0.9;
-        }
+  border: none;
+  border-radius: 12px;
+
+  color: white;
+  font-weight: 700;
+  font-size: 16px;
+
+  cursor: pointer;
+
+  background: linear-gradient(
+    90deg,
+    #ff6b6b,
+    #ffa94d,
+    #74c0fc,
+    #b197fc,
+    #d0ebff,
+    #e9fac8
+  );
+
+  background-size: 400% 400%;
+  animation: buttonBlend 6s ease infinite;
+
+  transition: transform 0.2s ease;
+}
+
+/* Hover effect */
+
+button:hover {
+  transform: scale(1.03);
+}
+
+/* Gradient animation */
+
+@keyframes buttonBlend {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
 
         .navbar {
   position: fixed;
