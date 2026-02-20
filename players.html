@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+   <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+   <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+
+<title>Intramurals Players</title>
+
+<style>
+
+/* GLOBAL */
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  padding-top: 80px;
+
+  background: linear-gradient(
+    90deg,
+    #ffd6d6,
+    #d6e0ff,
+    #d6ffe8,
+    #fff6cc
+  );
+
+  background-size: 400% 400%;
+  animation: softBlend 20s ease infinite;
+}
+
+/* BACKGROUND ANIMATION */
+
+@keyframes softBlend {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* NAVBAR */
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background: linear-gradient(
+    270deg,
+    #ff0000,
+    #0055ff,
+    #2ecc71,
+    #ffd700
+  );
+
+  background-size: 600% 600%;
+  animation: gradientShift 12s ease infinite;
+
+  padding: 14px 28px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+  z-index: 999;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.nav-brand {
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 22px;
+  margin: 0;
+  padding: 0;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: black;
+  font-weight: 700;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+.nav-links a:hover {
+  background: rgba(255,255,255,0.35);
+}
+
+/* CARD */
+
+.card {
+  max-width: 420px;
+  margin: 40px auto;
+  background: white;
+  border-radius: 14px;
+  padding: 26px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* BUTTON */
+
+.gradient-btn {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+
+  background: linear-gradient(
+    90deg,
+    red,
+    blue,
+    green,
+    yellow
+  );
+}
+
+/* PLAYER LIST */
+
+.players {
+  margin-top: 15px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+  <nav class="navbar">
+  <div class="nav-brand">Intramurals</div>
+  <ul class="nav-links">
+    <li><a href="home.html">Home</a></li>
+    <li><a href="index.html">Teams</a></li>
+    <li><a href="players.html">Players</a></li>
+  </ul>
+</nav>
+<!-- MAIN CARD -->
+
+<div class="card">
+
+<h3>Intramurals Players:</h3>
+
+<button class="gradient-btn">Click here</button>
+
+<div class="players">
+1) Max Ancheta<br>
+2) Alonso Asuncion<br>
+3) Lorenzo Battung<br>
+4) Victor Buenvenida <br>
+5) Kayla Casul<br>
+6) Athena Catapang<br>
+7) Cade Chua<br>
+8) Zyan Eusebio<br>
+9) Radhika Evangelio<br>
+10) Mara Fado<br>
+11) Kleiser Fermocil<br>
+12) Curt Fernando<br>
+13) Ethan Francia<br>
+14) Sophia Jimenez<br>
+15) Javi Mabilog<br>
+16) AC Mactal<br>
+17) Soleil Magday<br>
+18) Yanna Moya<br>
+19) Zoe Mutia<br>
+20) Luis Nazareno<br>
+21) Arabella Quinto<br>
+22) Inigo Romero<br>
+23) Kyler Santos<br>
+24) Jaedin Sarao<br>
+25) Briana Sy<br>
+26) Charlotte Sy<br>
+27) Jared Udono<br>
+28) KC Vida<br>
+</div>
+
+</div>
+
+</body>
+</html>
